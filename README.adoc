@@ -32,6 +32,7 @@ A collection of tools for writing, documentation and personal knowledge work.
 * https://www.adoc-studio.app[adoc Studio] - AsciiDoc editor for Mac, iPad and iPhone.
 * https://ulysses.app[Ulysses] - Writing app for focused drafting, document management and flexible export.
 * https://papyrus.de[Papyrus] - Writing software for novels and long-form texts.
+* https://www.imagineyourbook.com[ImagineYourBook] - AI book writing web app that plans and drafts complete text-based books (about 5,000 to 120,000 words) with a cover and exports to Word, EPUB and Markdown, developed in Fellbach near Stuttgart.
 
 == Office, Finance & Administration
 
