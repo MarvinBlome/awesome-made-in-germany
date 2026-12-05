@@ -55,6 +55,7 @@ A collection of tools for developers, admins and technical users.
 * https://www.icab.de[iCab] - One of the oldest browsers still in existence, now mainly known as iCab Mobile for iOS.
 * https://www.syniumsoftware.com/de/screenium[Screenium] - Screencast and screen-recording software for macOS and iOS.
 * https://ypipe.com[YPipe] - Local-first neuro-symbolic AI and knowledge graph desktop workspace for macOS, Windows and Linux, developed by iunera in Walldorf.
+* https://www.trustcomponent.com/en/products/captcha[TrustCaptcha] - Hosted CAPTCHA for web forms and sign-ins with a browser widget and server-side token verification, developed by Trustcaptcha GmbH in Munich.
 
 == Design, Media & Creative Tools
 
