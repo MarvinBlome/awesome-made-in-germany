@@ -24,6 +24,7 @@ A collection of tools for planning, organizing and getting work done.
 * https://bighairygoal.com[Big Hairy Goal] - Mind-mapping, brainstorming and progress-tracking app.
 * https://notegen.co[NoteGen] - AI-assisted assistant for creating notes and content from audio and voice recordings.
 * https://noteship.com[Noteship] - Note-taking and knowledge-management app for structured notes and Zettelkasten methods.
+* https://gethobba.app/en/[Hobba] - To-do app for iPhone, iPad, Mac and Apple Watch with projects and a kanban board, without an account or a subscription.
 
 == Writing, Documentation & Knowledge
 
