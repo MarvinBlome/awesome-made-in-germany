@@ -45,6 +45,7 @@ A collection of business, office and finance tools.
 * https://www.steuertipps.de[SteuerSpar Erklärung] - Tax software for preparing German income tax returns.
 * https://www.buhl.de[WISO Steuer] - Leading TÜV-certified tax filing software for Germany.
 * https://www.ragtime.de[RagTime] - Frame-based business publishing software combining word processing, spreadsheets and graphics.
+* https://brief-generator.de[Brief-Generator] - Browser-based editor for letters in the German DIN 5008 layout, with the address placed in the envelope window. No account, letters stay on the device.
 
 == Developer & Technical Tools
 
