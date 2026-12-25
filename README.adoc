@@ -55,6 +55,7 @@ A collection of tools for developers, admins and technical users.
 * https://www.icab.de[iCab] - One of the oldest browsers still in existence, now mainly known as iCab Mobile for iOS.
 * https://www.syniumsoftware.com/de/screenium[Screenium] - Screencast and screen-recording software for macOS and iOS.
 * https://ypipe.com[YPipe] - Local-first neuro-symbolic AI and knowledge graph desktop workspace for macOS, Windows and Linux, developed by iunera in Walldorf.
+* https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/[Liebreich XRechnung & ZUGFeRD Validator] - German KoSIT v1.6.3 web validator (RAM-only, no registration) with companion open-source MIT pre-check CLI https://github.com/Liebreich-Software/xrechnung-cli[xrechnung-cli] for XRechnung 3.0.2 and ZUGFeRD 2.3 e-invoices.
 
 == Design, Media & Creative Tools
 
