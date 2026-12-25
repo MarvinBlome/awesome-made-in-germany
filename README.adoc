@@ -44,6 +44,7 @@ A collection of business, office and finance tools.
 * https://www.application-systems.de/bankx/index.html[Bank X] - Secure online banking software for macOS with local data storage and account management.
 * https://www.steuertipps.de[SteuerSpar Erklärung] - Tax software for preparing German income tax returns.
 * https://www.buhl.de[WISO Steuer] - Leading TÜV-certified tax filing software for Germany.
+* https://vatgpt.de/en[VAT GPT] - German tax software in the browser for online sellers on Amazon and eBay, self-employed people and small businesses. It prepares advance VAT returns, annual VAT returns, EÜR (income surplus statement), trade tax and income tax returns and, with VAT GPT Pro, sends them to the tax office through ELSTER.
 * https://www.ragtime.de[RagTime] - Frame-based business publishing software combining word processing, spreadsheets and graphics.
 
 == Developer & Technical Tools
